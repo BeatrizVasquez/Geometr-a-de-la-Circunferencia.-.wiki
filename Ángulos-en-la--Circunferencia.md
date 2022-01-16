@@ -2,7 +2,7 @@ Los ángulos en la circunferencia hacen relación a la relación existente entre
 
 Para trazarlos es interesante contar con recursos didácticos tales como la escuadra y el cartabón, así como conocimientos para trazar perpendiculares con regla y compás
 
-![Geometría de la circunferencia ](https://www.google.com/search?q=ANGULOS+EN+LA+CIRCUNFERENCIA&rlz=1C1NDCM_esSV926SV927&sxsrf=AOaemvJQ0r3kLcNg6LwanDk4XyeMwBlWnA:1642310724997&source=lnms&tbm=isch&sa=X&ved=2ahUKEwi76P6axLX1AhXTtTEKHYlODZEQ_AUoAXoECAgQAw&cshid=1642310874505736&biw=1366&bih=657&dpr=1#imgrc=7TMLImby90l2qM)
+![Geometría de la circunferencia ](https://www.google.com/search?q=geometr%C3%ADa+de+la+circunfernecia&tbm=isch&ved=2ahUKEwir96PjxLX1AhVGBd8KHR1-DGIQ2-cCegQIABAA&oq=geometr%C3%ADa+de+la+circunfernecia&gs_lcp=CgNpbWcQAzoECAAQQzoFCAAQgAQ6BwgjEO8DECc6CAgAEIAEELEDOgQIABAYUMEHWN84YIk6aAVwAHgBgAGRAogB9yOSAQY3LjIzLjSYAQCgAQGqAQtnd3Mtd2l6LWltZ8ABAQ&sclient=img&ei=3KzjYauZJMaK_Aad_LGQBg&bih=657&biw=1366&rlz=1C1NDCM_esSV926SV927#imgrc=hADUFZ7ygrJNVM&imgdii=vpNcjVWjD_O5TM)
 
 **Ángulo central**:El ángulo central tiene su vértice en el centro de la circunferencia y sus lados son dos radios. La medida de un arco es la de su ángulo central correspondiente.
 
