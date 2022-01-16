@@ -2,7 +2,7 @@ Los ángulos en la circunferencia hacen relación a la relación existente entre
 
 Para trazarlos es interesante contar con recursos didácticos tales como la escuadra y el cartabón, así como conocimientos para trazar perpendiculares con regla y compás
 
-![Ángulos de la circunferencia](https://www.google.com/search?q=angulos+en+la+circunferencia&tbm=isch&ved=2ahUKEwj8pu2uyLX1AhVdwikDHU5tBrIQ2-cCegQIABAA&oq=ang&gs_lcp=CgNpbWcQARgAMgcIIxDvAxAnMgQIABBDMgQIABBDMgQIABBDMgQIABBDMgQIABBDMgQIABBDMgQIABBDMgQIABBDMggIABCABBCxAzoFCAAQgAQ6CAgAELEDEIMBUABYzgFgzg5oAHAAeACAAXyIAewCkgEDMC4zmAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=oLDjYfzWF92Ep8kPztqZkAs&bih=657&biw=1366&rlz=1C1NDCM_esSV926SV927#imgrc=miHa4iRhIZtEOM)
+[Ángulos de la circunferencia](https://www.google.com/search?q=angulos+en+la+circunferencia&tbm=isch&ved=2ahUKEwj8pu2uyLX1AhVdwikDHU5tBrIQ2-cCegQIABAA&oq=ang&gs_lcp=CgNpbWcQARgAMgcIIxDvAxAnMgQIABBDMgQIABBDMgQIABBDMgQIABBDMgQIABBDMgQIABBDMgQIABBDMgQIABBDMggIABCABBCxAzoFCAAQgAQ6CAgAELEDEIMBUABYzgFgzg5oAHAAeACAAXyIAewCkgEDMC4zmAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=oLDjYfzWF92Ep8kPztqZkAs&bih=657&biw=1366&rlz=1C1NDCM_esSV926SV927#imgrc=miHa4iRhIZtEOM)
 
 **Ángulo central**:El ángulo central tiene su vértice en el centro de la circunferencia y sus lados son dos radios. La medida de un arco es la de su ángulo central correspondiente.
 
@@ -13,6 +13,9 @@ Para trazarlos es interesante contar con recursos didácticos tales como la escu
 ** Ángulo interior**: Su vértice es interior a la circunferencia y sus lados secantes a ella. Mide la mitad de la suma de las medidas de los arcos que abarcan sus lados y las prolongaciones de sus lados. 
 
 **Ángulo exterior**: Su vértice es un punto exterior a la circunferencia y los lados de sus ángulos son secantes a ella. Su vértice es un punto exterior a la circunferencia y los lados de sus ángulos son uno tangente y otro secante a ella. Su vértice es un punto exterior a la circunferencia y los lados de sus ángulos son tangentes a ella
+
+
+Veamos el siguiente video:
 
 [Ángulos en la circunferencia ](https://www.youtube.com/watch?v=vICf_JIwar4)
 
